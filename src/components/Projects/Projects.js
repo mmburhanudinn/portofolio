@@ -6,6 +6,7 @@ import leaf from "../../Assets/Projects/aladinmall.png";
 import emotion from "../../Assets/Projects/mpm.png";
 import lauretta from "../../Assets/Projects/lauretta.png";
 import chatify from "../../Assets/Projects/alva.png";
+import wynn from "../../Assets/Projects/Wynn.png";
 import suicide from "../../Assets/Projects/bsi.png";
 import bitsOfCode from "../../Assets/Projects/sfid.png";
 import seller from "../../Assets/Projects/seller.png";
@@ -34,6 +35,17 @@ function Projects() {
               NextJS"
               ghLink=""
               demoLink="https://alvaauto.com/"
+            />
+          </Col>
+
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={wynn}
+              isBlog={false}
+              title="Wynn Mobile Apps"
+              description="Wynn Resorts is recognized globally for offering high-end guest experiences that are simply unmatched: elegant accommodations, world-class dining, thrilling casinos that cater to every level of guest, sensational entertainment, coveted designer boutiques, idyllic poolscapes, and much more, all enhanced by a keen attention to thoughtful, personalized service."
+              ghLink=""
+              demoLink="https://www.wynnlasvegas.com/"
             />
           </Col>
 
